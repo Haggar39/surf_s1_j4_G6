@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Surfing Project</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">The Surfing Project</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Le programme</a>
+                    </li>
+                    <li class="nav-item">
+                        
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Nos prochaines sessions</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section introductive -->
+    <div class="bg-dark text-white text-center py-5" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=1200') center/cover;">
+        <div class="container py-5">
+            <h1 class="display-3 fw-bold mb-4">Partez à l'aventure</h1>
+            <p class="lead mb-4">Découvrez notre école de surf en peer-learning</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#" class="btn btn-primary btn-lg">Je m'inscris à la prochaine session</a>
+                <a href="#" class="btn btn-outline-light btn-lg">Je découvre le programme</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3 Points Section -->
+    <div class="container py-5">
+        <h2 class="text-center mb-5">The Surfing Project en 3 points</h2>
+        <div class="row g-4">
+            <div class="col-md-4 text-center">
+                <i class="bi bi-currency-euro fs-1 text-primary mb-3"></i>
+                <h3 class="h4">Pas chère</h3>
+                <p class="text-muted">Donec sed odio dui. Etiam porta sem malesuada magna mollis euismod. Nullam id dolor id nibh ultricies vehicula ut id elit. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Praesent commodo cursus magna.</p>
+            </div>
+            <div class="col-md-4 text-center">
+                <i class="bi bi-arrow-through-heart fs-1 text-primary mb-3"></i>
+                <h3 class="h4">Relax</h3>
+                <p class="text-muted">Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit. Cras mattis consectetur purus sit amet fermentum. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh.</p>
+            </div>
+            <div class="col-md-4 text-center">
+                <i class="bi bi-people fs-1 text-primary mb-3"></i>
+                <h3 class="h4">La communauté</h3>
+                <p class="text-muted">Donec sed odio dui. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Vestibulum id ligula porta felis euismod semper. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- section Témoignages -->
+    <div class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Témoignages</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=600" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Surf">
+                        <div class="card-body">
+                            <p class="card-text">Surfing's not a sport, it's a way of life, it's no hobby. It's a way of looking at that wave and saying, "Hey bud, let's party!"</p>
+                            <p class="text-muted mb-0">Jeff, Avril 2019</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=600" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Van life">
+                        <div class="card-body">
+                            <p class="card-text">Grâce à TSP je fais le tour du monde avec mon van et fais du surf ! Si l'expérience était à refaire je le referais plein de fois.</p>
+                            <p class="text-muted mb-0">Jean-Michel, Octobre 2018</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Price Section -->
+    <div class="container py-5">
+        <h2 class="text-center mb-5">Prix</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card text-center h-100">
+                    <div class="card-header bg-white">
+                        <h3 class="h5 mb-0">Semaine d'essai</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="display-4 fw-bold mb-3">0€</div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-check-lg text-success me-2"></i>Le kiff</li>
+                            <li class="mb-2"><i class="bi bi-check-lg text-success me-2"></i>À Bali</li>
+                            <li class="mb-2"><i class="bi bi-check-lg text-success me-2"></i>Pendant 1 semaine</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-primary w-100 mt-3">S'inscrire</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center h-100">
+                    <div class="card-header bg-white">
+                        <h3 class="h5 mb-0">Early Bird</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="display-4 fw-bold mb-3">15€</div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-check-lg text-success me-2"></i>Le kiff</li>
+                            <li class="mb-2"><i class="bi bi-check-lg text-success me-2"></i>À Bali</li>
+                            <li class="mb-2"><i class="bi bi-check-lg text-success me-2"></i>Pendant 12 semaines</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary w-100 mt-3">S'inscrire</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center h-100">
+                    <div class="card-header bg-white">
+                        <h3 class="h5 mb-0">En trois fois</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="display-4 fw-bold mb-3">7€<small class="fs-6">/mo</small></div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-check-lg text-success me-2"></i>Le kiff</li>
+                            <li class="mb-2"><i class="bi bi-check-lg text-success me-2"></i>À Bali</li>
+                            <li class="mb-2"><i class="bi bi-check-lg text-success me-2"></i>Pendant 12 semaines</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary w-100 mt-3">S'inscrire</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-light text-center text-muted py-4">
+        <div class="container">
+            <p class="mb-0">© Bootstrap, et The Surfing Project</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
